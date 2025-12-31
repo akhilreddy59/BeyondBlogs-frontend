@@ -1,16 +1,45 @@
-# React + Vite
+# 🎨 BeyondChats Content Enhancer - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the **Frontend (Phase 3)** of the BeyondChats Assessment. It is a React-based dashboard that fetches blog articles from the Laravel API and displays a side-by-side comparison of the **Original Content** vs. the **AI-Enhanced Version**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
+* **Framework:** React (Vite)
+* **Styling:** Tailwind CSS (or Standard CSS based on your setup)
+* **HTTP Client:** Axios
+* **State Management:** React Hooks (`useState`, `useEffect`)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📋 Prerequisites
+Before running this project, ensure you have the following installed:
+1.  **Node.js** (v16 or higher)
+2.  **NPM** (Included with Node.js)
+3.  **The Backend Service:** The Laravel backend must be running on `http://127.0.0.1:8000` for data to load.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Installation & Setup
+
+### 1. Clone the Repository
+Open your terminal and navigate to the project folder:
+```bash
+git clone <your-repo-url>
+cd frontend
+2. Install Dependencies
+Install all required node packages:
+
+Bash
+
+npm install
+3. Start the Development Server
+Run the local server:
+
+Bash
+
+npm run dev
+You will see an output like this:
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
